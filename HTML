@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santiago Angel | UI/UX & Art</title>
+    <link rel="stylesheet" href="style.css">
+    <style>:root { --primary-color: #ea580c; --primary-hover: #c2410c; }</style>
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <h1 class="logo">Santi.Design</h1>
+            <nav><ul class="nav-links"><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="#skills">Habilidades</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#contacto">Contacto</a></li></ul></nav>
+            <button id="theme-toggle" aria-label="Cambiar modo oscuro">🌙</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <h2 class="hero-title">Hola, soy <span>Santiago Angel</span></h2>
+                <p class="hero-quote">"La creatividad sin estructura es solo un sueño; yo le doy código visual."</p>
+                <a href="#contacto" class="btn-primary">Ver Portafolio</a>
+            </div>
+            <div class="hero-image"><img src="https://via.placeholder.com/350/ea580c/ffffff?text=Santiago" alt="Foto de Santiago"></div>
+        </section>
+
+        <section class="about" id="sobre-mi">
+            <h2>Píxeles y Experiencias</h2>
+            <article class="about-text">
+                <p>Estudiante de décimo grado enfocado en el lado visual de la tecnología. Disfruto entendiendo cómo interactúan las personas con las pantallas. Mi objetivo es combinar la psicología del color, el diseño gráfico y el código Frontend para crear páginas web que no solo funcionen, sino que cuenten una historia y se sientan vivas.</p>
+            </article>
+        </section>
+
+        <section class="skills" id="skills">
+            <h2>Herramientas Creativas</h2>
+            <div class="skills-grid">
+                <article class="skill-item"><div class="skill-info"><span>Figma / UI Design</span><span>95%</span></div><div class="progress-bar"><div class="progress" style="width: 95%;"></div></div></article>
+                <article class="skill-item"><div class="skill-info"><span>HTML & CSS (Maquetación)</span><span>85%</span></div><div class="progress-bar"><div class="progress" style="width: 85%;"></div></div></article>
+                <article class="skill-item"><div class="skill-info"><span>Ilustración Digital</span><span>90%</span></div><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></article>
+            </div>
+        </section>
+
+        <section class="projects" id="proyectos">
+            <h2>Obras Destacadas</h2>
+            <div class="projects-grid">
+                <article class="card"><div class="card-icon">🎨</div><div class="card-content"><h3>Rediseño App Escolar</h3><p>Mockup en Figma rediseñando la plataforma de notas del colegio para hacerla más intuitiva.</p></div></article>
+                <article class="card"><div class="card-icon">📰</div><div class="card-content"><h3>Periódico Digital</h3><p>Maquetación completa del periódico estudiantil usando CSS Grid y tipografías modernas.</p></div></article>
+            </div>
+        </section>
+
+        <section class="contact" id="contacto">
+            <h2>Hablemos de Diseño</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info"><h3>Redes</h3><p>✉️ santiago.ux@email.com</p><p>🐙 github.com/santi-design</p></div>
+                <div class="contact-container">
+                    <form class="contact-form">
+                        <div class="form-group"><input type="text" required placeholder="Tu nombre"></div>
+                        <div class="form-group"><input type="email" required placeholder="tu@correo.com"></div>
+                        <div class="form-group"><textarea rows="4" required placeholder="¿Listo para crear algo increíble?"></textarea></div>
+                        <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
